@@ -113,5 +113,4 @@ jupyter notebook CustomerVoiceIntelligence.ipynb
 ---
 
 ## Author
-Arhum Sameed — MSc Business Analytics, Queen's University Belfast  
-[LinkedIn](your-linkedin-url)
+Arhum Sameed — MSc Business Analytics
